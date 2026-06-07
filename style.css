@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: white; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+
+.page {
+  width: 1120px;
+  margin: 0 auto;
+  padding-top: 40px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.logo {
+  font-family: 'Mulish', sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.logo span {
+ color: aqua;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  transition: color 0.2s;
+  color: gray;
+ 
+}
+
+
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.content h1 {
+  font-family: 'Mulish', sans-serif;
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.content h1 span {
+  color: var(--primary-color);
+}
+
+.content p {
+  font-size: 16px;
+  line-height: 28px;
+  color: var(--text-light);
+  margin-bottom: 40px;
+}
+
+.content p strong {
+  color: var(--text-dark);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+ 
+  padding: 16px 32px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.image-container img {
+  max-width: 100%;
+  display: block;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  font-size: 14px;
+  color: var(--text-light);
+  border-top: 1px solid #E5E5E5;
+  margin-top: auto;
+}
+
+footer a {
+  color: var(--text-dark);
+  font-weight: bold;
+  
+}
+
+.p {
+  color: black;
+  border: #E5E5E5;
+}
+.button {
+ border: 700px;
+ background-color: #38c191;
+ width: 100px;
+ height: 50px;
+
+}
+
+.EXCLUSIVE {
+color: #38c191;
+}
