@@ -13,6 +13,11 @@ body {
     align-items: center;
     min-height: 100vh;
     padding: 20px;
+    
+}
+
+h1,p,strong,span,button {
+    font-family: "Dancing Script", cursive;
 }
 
 
@@ -23,49 +28,66 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  padding-left:90px ;
+  padding-right: 90px;
 }
 
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 80px;
-}
-
-.logo {
-  font-family: 'Mulish', sans-serif;
-  font-size: 32px;
-  font-weight: bold;
-  color: var(--text-dark);
-  text-decoration: none;
-}
+header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-bottom: 80px; 
+    
+    /* التعديل هنا: استبدلنا المارجن اليمين بـ padding متوازن من الطرفين */
+    padding: 20px 80px; 
+    width: 100%;
+    box-sizing: border-box; /* يضمن حساب المساحات بشكل صحيح بدون خروج عن الشاشة */
+} 
+.logo { 
+    font-family: 'Mulish', sans-serif; 
+    font-size: 22px; 
+    font-weight: bold; 
+    color: var(--text-dark); 
+    text-decoration: none; 
+    
+    /* تم حذف padding-right: 90px لأنه كان يدفع اللوجو والـ nav بطريقة خاطئة */
+} 
 
 .logo span {
- color: aqua;
+ color: #89C5CC;
 }
-
-nav ul {
-  display: flex;
-  list-style: none;
-  gap: 32px;
-}
-
-nav a {
-  text-decoration: none;
-  color: var(--text-dark);
-  font-weight: 600;
-  transition: color 0.2s;
-  color: gray;
- 
-}
-
-
-
-main {
+nav {
+    /* جعل الـ nav يأخذ مساحة مرنة ليدفع اللينكات لأقصى اليمين */
   display: flex;
   align-items: center;
-  justify-content: space-between;
+}
 
+
+nav ul { 
+    display: flex; 
+    list-style: none; 
+    gap: 32px; 
+    justify-content: flex-start; 
+    padding: 0; 
+    margin-bottom: 0;
+}
+
+.header-left, .header-right {
+  display: flex;
+  align-items: center;
+}
+nav a { 
+    text-decoration: none; 
+    font-weight: 600; 
+    transition: color 0.2s; 
+    color: #7D7987; 
+}
+
+main { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    margin-bottom: 90px; 
 }
 
 .content h1 {
@@ -77,18 +99,19 @@ main {
 }
 
 .content h1 span {
-  color: var(--primary-color);
+  color: #89C5CC;
+
 }
 
 .content p {
   font-size: 16px;
   line-height: 28px;
-  color: var(--text-light);
+  color: #7D7987;
   margin-bottom: 40px;
 }
 
 .content p strong {
-  color: var(--text-dark);
+  color:rgb(97, 94, 94);
 }
 
 .btn {
@@ -108,25 +131,32 @@ main {
 
 .btn:hover {
   opacity: 0.9;
+  color: transparent;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+     transition: background-color 0.3s ease;
 }
 
 .image-container img {
   max-width: 100%;
   display: block;
+  top: 100px;
 }
 
 footer {
   text-align: center;
-  padding: 40px 0;
+  padding: 40px 40px 50px 80px ;
   font-size: 14px;
+ 
+ 
+  
   color: var(--text-light);
-  border-top: 1px solid #E5E5E5;
-  margin-top: auto;
+ 
 }
 
 footer a {
-  color: var(--text-dark);
+  color: black;
   font-weight: bold;
+   margin-top: 50px;
   
 }
 
@@ -135,13 +165,14 @@ footer a {
   border: #E5E5E5;
 }
 .button {
- border: 700px;
+
  background-color: #38c191;
- width: 100px;
- height: 50px;
+ width: 169px;
+ height: 56px;
+border-radius: 5px;
+ color: #E5E5E5;
+ border-color:#38c191 ;
+
 
 }
 
-.EXCLUSIVE {
-color: #38c191;
-}
